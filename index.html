@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>سبحة — Sabha</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f6b52">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+<div id="v-t" class="view">
+ <div class="top">
+  <button id="bSnd">🔊 صوت</button><button id="bVib">📳 اهتزاز</button><button id="bBg">🎨 خلفية</button><button id="bBead">📿 خرز</button><button id="bLen">⭕ 33</button>
+ </div>
+ <canvas id="cv"></canvas>
+ <div class="hud"><div id="num">0</div></div>
+  <div class="bot">
+  <div class="meta"><span id="dh"></span><span id="sub"></span></div>
+  <div class="chips" id="chips"></div>
+  <div class="row"><span id="today"></span><button id="reset"><i></i><span id="rl">تصفير (اضغط مطولاً)</span></button></div>
+ </div>
+</div>
+<div id="v-a" class="view page"></div><div id="v-p" class="view page"></div><div id="v-d" class="view page"></div><div id="v-m" class="view page"></div>
+<nav id="nav"></nav>
+</div>
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/state.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/tasbih.js"></script>
+<script src="js/beads.js"></script>
+<script src="js/controls.js"></script>
+<script src="js/content.js"></script>
+<script src="js/views.js"></script>
+<script src="js/prayer.js"></script>
+<script src="js/more.js"></script>
+<script src="js/nav.js"></script>
+</body>
+</html>
